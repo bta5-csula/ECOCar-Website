@@ -2,7 +2,7 @@
 
 The public-facing website for the Cal State LA EcoCAR team, a participant in the EcoCAR Innovation Challenge.
 
-**Live website:** [calstatela-ecocar.vercel.app](https://calstatela-ecocar.vercel.app/)
+**Live website:** [www.csula-ecocar.org](https://www.csula-ecocar.org/)
 
 ## Pages
 

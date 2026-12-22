@@ -7,7 +7,7 @@ This guide keeps the GitHub repository professional while making the local proje
 Use the following public repository details:
 
 - **Description:** Official website for Cal State LA EcoCAR, a multidisciplinary student team competing in the EcoCAR Innovation Challenge.
-- **Website:** `https://calstatela-ecocar.vercel.app/`
+- **Website:** `https://www.csula-ecocar.org/`
 - **Topics:** `cal-state-la`, `ecocar`, `ecocar-innovation-challenge`, `electric-vehicles`, `automotive-engineering`, `student-engineering`, `sustainable-mobility`, `community-outreach`, `accessibility`, `static-site`
 
 Do not use **CSULA** or **Charging Eagles** as the primary repository identity. Do not add General Motors as a sponsor or topic.

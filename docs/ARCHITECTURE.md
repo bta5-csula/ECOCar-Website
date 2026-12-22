@@ -74,4 +74,4 @@ Before committing or publishing a material change:
 
 ## Deployment
 
-Vercel publishes the production site from the `main` branch and repository root at `https://calstatela-ecocar.vercel.app/`. Internal public links and assets are repository-relative so the same files work locally and on the production hostname.
+Vercel publishes the production site from the `main` branch and repository root at `https://www.csula-ecocar.org/`. Internal public links and assets are repository-relative so the same files work locally and on the production hostname.

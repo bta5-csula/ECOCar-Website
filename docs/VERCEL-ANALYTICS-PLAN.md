@@ -2,7 +2,7 @@
 
 ## Public address
 
-- Vercel project address: `https://calstatela-ecocar.vercel.app/`.
+- Production website: `https://www.csula-ecocar.org/`.
 - Long-term institutional option: request `ecocar.calstatela.edu` from Cal State LA and connect it to the Vercel project.
 
 ## Ownership
