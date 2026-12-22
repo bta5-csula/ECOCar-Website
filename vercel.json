@@ -2,6 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "calstatela-ecocar\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.csula-ecocar.org/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
